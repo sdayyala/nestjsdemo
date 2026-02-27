@@ -4,7 +4,7 @@ import { Controller, Get } from '@nestjs/common';
 export class AppController {
   @Get()
   root(): string {
-    return 'Hello from Commerce POC!';
+    return 'Hello from Node POC!';
   }
 
   @Get('health')
